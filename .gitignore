@@ -1,0 +1,9 @@
+# Jupyter
+.ipynb_checkpoints/
+# Python
+__pycache__/
+*.pyc
+.venv/
+# macOS / Windows
+.DS_Store
+Thumbs.db
