@@ -118,8 +118,6 @@ Los datos del proyecto final están en su propia carpeta `proyecto-cazadores-de-
 
 **Datos que requieren internet.** Varios notebooks de las unidades 2 a 4 descargan su CSV directamente del repositorio del profesor (`mricardo89/data-mining`), así que necesitan conexión. Los casos de cafetería, GameStore y Amazon Hub usan transacciones sintéticas definidas dentro del propio notebook.
 
-**Datos que no están en este repositorio.** Cuatro notebooks de la unidad 5 esperan archivos que no se subieron: `vuelos_10k.csv` (`03-representacion-de-grafos`), `logistica_baja_california.csv` (`02-logistica-baja-california`) y `twitch_raids_y_collabs.csv` junto con `ventas_productos.csv` (`04-extraccion-de-grafos`). Para ejecutarlos hay que pedirlos al profesor o agregarlos a `datasets/` y ajustar la ruta.
-
 ---
 
 ## Cómo ejecutarlo
